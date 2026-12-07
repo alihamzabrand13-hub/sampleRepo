@@ -1,0 +1,320 @@
+/* body {
+    display: grid;
+    grid-template-rows: auto;
+    justify-content: center;
+} */
+.cont{
+    height: 900px;
+    width: 900px;
+    background-color: #eff0f2;
+    display: grid;
+    grid-template-columns: 1fr 8fr 30fr;
+}
+.ch1{
+    display: grid;
+    grid-template-rows: auto;
+    height: 700px;
+    width: 90px;
+    background-color: #e4e9ec;
+    gap: 30px;
+     align-content: start;
+    justify-items: center;
+}
+#img1{
+    height: 90px;
+    width: 90px;
+    background-color: #e4e9ec;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}
+
+#ic1{
+    padding-top: 70px;
+}
+#ch2{
+    background-color: #ffffff;
+    height: 700px;
+    width: 200px;
+    column-gap: 40px;
+    justify-items: center;
+}
+#t1{
+    font-family: sans-serif;
+    font-weight: 600;
+    justify-items: center;
+    
+}
+#m1{
+    padding-top: 30px;
+    height: 100px;
+    width: 200px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-content: start;
+    gap: 0px;
+    align-items: start;
+    justify-items: center;
+}
+#c1{
+    height: 85px;
+    width: 70px;
+    display: grid;
+    grid-template-rows: 1fr 9fr;
+    background-color: white;
+    box-shadow: 0px 3px 6px 0px gray;
+}
+#t2{
+    font-size: 8px;
+    text-align: center;
+}
+#c2{
+    height: 85px;
+    width: 70px;
+    display: grid;
+    grid-template-rows: 1fr 9fr;
+    background-color: white;
+    box-shadow: 0px 3px 6px 0px gray;
+}
+#t3{
+    font-size: 8px;
+    padding-left: 5px;
+}
+
+
+#m2{
+    margin-top: 10px;
+    padding-top: 5px;
+    height: 100px;
+    width: 200px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-content: start;
+    gap: 0px;
+    align-items: start;
+    justify-items: center;
+}
+#c3{
+     height: 85px;
+    width: 70px;
+    display: grid;
+    grid-template-rows: 1fr 9fr;
+    background-color: white;
+    box-shadow: 0px 3px 4px 0px gray;
+}
+#t4{
+    font-size: 8px;
+    padding-left: 5px;
+}
+#c4{
+    height: 85px;
+    width: 70px;
+    display: grid;
+    grid-template-rows: 1fr 9fr;
+    background-color: white;
+    box-shadow: 0px 3px 6px 0px gray;
+}
+#t5{
+    font-size: 8px;
+    text-align: center;
+}
+
+
+#m3{
+    margin-top: 10px;
+    padding-top: 5px;
+    height: 100px;
+    width: 200px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-content: start;
+    gap: 0px;
+    align-items: start;
+    justify-items: center;
+}
+#c5{
+     height: 85px;
+    width: 70px;
+    display: grid;
+    grid-template-rows: 1fr 9fr;
+    background-color: white;
+    box-shadow: 0px 3px 4px 0px gray;
+}
+#t6{
+    font-size: 8px;
+    padding-left: 5px;
+}
+#c6{
+     height: 85px;
+    width: 70px;
+    display: grid;
+    grid-template-rows: 1fr 9fr;
+    background-color: white;
+    box-shadow: 0px 3px 6px 0px gray;
+}
+#t7{
+    font-size: 8px;
+    padding-left: 5px;
+}
+
+
+#m4{
+    margin-top: 10px;
+    padding-top: 5px;
+    height: 100px;
+    width: 200px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    align-content: start;
+    gap: 0px;
+    align-items: start;
+    justify-items: center;
+}
+#c7{
+    height: 85px;
+    width: 70px;
+    display: grid;
+    grid-template-rows: 1fr 9fr;
+    background-color: white;
+    box-shadow: 0px 3px 4px 0px gray;
+}
+#t8{
+    font-size: 8px;
+    padding-left: 5px;
+    
+}
+#c8{
+     height: 85px;
+    width: 70px;
+    display: grid;
+    grid-template-rows: 1fr 9fr;
+    background-color: white;
+    box-shadow: 0px 3px 6px 0px gray;
+}
+#t9{
+    font-size: 8px;
+    padding-left: 5px;
+}
+#ch3{
+    background-color: white;
+    height: 700px;
+    width: fit-content;
+    gap: 90px;
+}
+#icon{
+    display: grid;
+    grid-template-columns: 1fr 13fr 20fr;
+    height: 20px;
+    width: 80px;
+    gap: 15px;
+}
+#ic{
+    padding-left: 450px;
+    padding-top: 15px;
+}
+#img1{
+    height: 120px;
+    width: 550px;
+    background-color: white;
+    background-image: url("./L1 images/Gemini_Generated_Image_m79rmkm79rmkm79r.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+#z1{
+    font-family: sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+}
+#jak{
+    position: relative;
+    left: -100px;
+    top: -10px;
+}
+#bt1{
+    font-size: 10px;
+    color: #cee5fb;
+    background-color: #2d4667;
+}
+
+#MeN{
+    display: grid;
+    grid-template-columns: 0.4fr 7fr 30fr 55fr;
+    gap: 10px;
+    margin-top: 20px;
+}
+.ca1{
+    height: 200px;
+    width: 115px;
+    background-image: url("./L1 images/Gemini_Generated_Image_m79rmkm79rmkm79r\ \(1\).png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: grid;
+    border-radius: 25px;
+    padding: 10px;
+}
+.z2{
+    color: #b13586;
+    font-family: sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    padding-left: 15px;
+}
+
+.ca2{
+    height: 200px;
+    width: 100px;
+    background-image: url("./L1 images/Gemini_Generated_Image_m79rmkm79rmkm79r\ \(2\).png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: grid;
+    border-radius: 25px;
+    padding: 14px;
+    margin-top: -7px;
+}
+.z3{
+    color: #299646;
+    font-family: sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    padding-left: 10px;
+    
+}
+.ca3{
+    height: 200px;
+    width: 100px;
+    background-image: url("./L1 images/Gemini_Generated_Image_m79rmkm79rmkm79r\ \(3\).png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: grid;
+    border-radius: 25px;
+    padding: 14px;
+    margin-top: -7px;
+}
+.z4{
+    color: #619ebd;
+    font-family: sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    padding-left: 10px;
+    
+}
+.ca4{
+    height: 200px;
+    width: 100px;
+    background-image: url("./L1 images/Gemini_Generated_Image_m79rmkm79rmkm79r\ \(4\).png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: grid;
+    border-radius: 25px;
+    padding: 14px;
+    margin-top: -7px;
+}
+.z5{
+    color: #7360fc;
+    font-family: sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    padding-left: 10px;
+    
+}

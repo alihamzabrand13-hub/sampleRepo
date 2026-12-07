@@ -1,0 +1,13 @@
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: aliceblue;
+    border: 1px solid red;
+    margin: 10px;
+    position: static;
+}
+
+.cont {
+    background-color: rgb(6, 6, 92);
+    padding: 10px;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <form class="m-12">
+        <label for="" class="block mb-2">Name:</label>
+        <input type="text" class="w-full p-2 mb-4 border rounded required:outline-green-500"
+            placeholder="Enter your name" required>
+        <label for="" class="block mb-2">Email:</label>
+        <input type="email" class="w-full p-2 mb-4 border rounded invalid:outline-red-500" placeholder="Enter your email"
+            required>
+        <input type="text" class="w-full p-2 mb-4 border rounded disabled:opacity-50" placeholder="Enter your nmae"
+            disabled>
+
+        <button type="submit"
+            class="bg-blue-500 text-white py-2 px-2 rounded peer-hover:bg-blue-700 focus:outline-none">Sumbit</button>
+    </form>
+</body>
+
+</html>

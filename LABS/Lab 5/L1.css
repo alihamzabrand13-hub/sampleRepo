@@ -1,0 +1,153 @@
+#cont{
+    background-color: #f3f2f7;
+    height: 150px;
+    width: 695px;
+}
+#pr{
+    height: 132px;
+    width: 680px;
+    padding: 8px;
+    display: grid;
+    grid-template-columns: 4fr 1fr;
+    gap: 10px;
+    
+}
+#ch1{
+    background-color: #fdfdfd;
+    display: grid;
+    grid-template-columns: 1fr 6fr 1fr;
+    border-radius: 10px;
+}
+#i1{
+    padding: 10px;
+}
+#t1{
+    padding-top: -40px;
+}
+#tx1{
+    padding-top: 20px;
+}
+#t1{
+    font-family: sans-serif;
+    font-weight: 600;
+}
+#t2{
+    font-family: sans-serif;
+    font-size: 12px;
+    color: #ab53db;
+}
+#t3{
+    font-family: sans-serif;
+    font-size: 8px;
+}
+#ic{
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    gap: 20px;
+}
+#ic1,#ic2,#ic3{
+    display: grid;
+    grid-template-columns: 20px auto; 
+    align-items: center;
+    column-gap: 10px;
+}
+#t4{
+    font-family: sans-serif;
+    font-size: 8px;
+}
+#t5{
+    font-family: sans-serif;
+    font-size: 8px;
+}
+#t6{
+    font-family: sans-serif;
+    font-size: 8px;
+    
+}
+.men{
+    display: grid;
+    grid-template-columns: 1fr 25fr;
+}
+#i2{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    padding-top: 5px;
+}
+#img2{
+    background-color: #ecebf2;
+    height: 29px;
+    width: 30px;
+    border-radius: 10px;
+    margin-top: 13px;
+    margin-left: -45px;
+}
+#i3{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    padding-top: 5px;
+}
+#img3{
+    background-color: #ecebf2;
+    height: 29px;
+    width: 30px;
+    border-radius: 10px;
+    margin-top: 13px;
+    margin-left: -10px;
+}
+#ch2{
+    background-color: #b057e1;
+    height: 110px;
+    width: 130px;
+    padding: 13px;
+    display: grid;
+    grid-template-rows: auto auto auto auto;
+    border-radius: 10px;
+}
+#t11{
+    font-size: 8px;
+    font-family: sans-serif;
+    color: #f5f2f3;
+}
+#i5{
+    margin-left: 90px;
+    margin-top: -40px;
+}
+#t12{
+    font-weight: 500;
+    font-family: sans-serif;
+    position: relative;
+    color:  #f5f2f3;
+    margin-top: -25px;
+}
+#t13{
+    font-size: 8px;
+    font-family: sans-serif;
+    color: #e1b4e9;
+    margin-top: -5px;
+}
+#t14{
+    font-family: sans-serif;
+    font-size: 9.6px;
+    color: #e1b4e9;
+}
+#l1{
+    gap: 4px;
+    padding-left: 13px;
+    margin-top: 5px;
+}
+#btn{
+    background-color: #464353;
+    border-radius: 10px;
+   
+}
+#p1{
+    color: #a9a7b6;
+    font-family: sans-serif;
+    font-size: 10px;
+    
+}
+#b1{
+ margin-top: -10px;
+}

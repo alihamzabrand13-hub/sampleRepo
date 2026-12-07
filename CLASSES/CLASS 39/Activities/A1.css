@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: #f1f5f9;
+  color: #1e293b;
+  display: flex;
+  justify-content: center;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 480px; /* Mobile App Width */
+  min-height: 100vh;
+  background: #f8fafc;
+  padding-bottom: 40px;
+}
+
+.app-header {
+  background: #2563eb;
+  color: white;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.app-header h1 { font-size: 1.2rem; }
+
+.screen { padding: 16px; }
+.hidden { display: none !important; }
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: #e2e8f0;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tab-btn.active {
+  background: #2563eb;
+  color: white;
+}
+
+/* Cards & Forms */
+.card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+  margin-bottom: 16px;
+}
+
+.form-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.inline-form {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+label { font-size: 0.85rem; font-weight: 600; color: #475569; }
+.hint { font-size: 0.8rem; color: #64748b; }
+
+/* Buttons */
+button { cursor: pointer; border: none; border-radius: 8px; font-weight: 600; }
+.btn-primary { background: #2563eb; color: white; padding: 10px 14px; }
+.btn-secondary { background: #64748b; color: white; padding: 10px 14px; }
+.btn-danger { background: #ef4444; color: white; padding: 6px 12px; font-size: 0.85rem; }
+.btn-edit { background: #f59e0b; color: white; padding: 6px 12px; font-size: 0.85rem; }
+
+/* Badges & Lists */
+.badge-list { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.badge {
+  background: #dbeafe;
+  color: #1e40af;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.status-pending {
+  background: #fef3c7;
+  color: #b45309;
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.ticket-card {
+  background: white;
+  padding: 14px;
+  border-radius: 10px;
+  border-left: 4px solid #2563eb;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  margin-bottom: 12px;
+}
+
+.ticket-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.ticket-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}

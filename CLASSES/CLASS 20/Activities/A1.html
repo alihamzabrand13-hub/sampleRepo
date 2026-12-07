@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div class="flex gap-5 flex-1 portrait:flex-col-reverse p-4 md:p-6 ">
+        <div class="min-h-screen bg-[#dddde9]  flex gap-7 pr-4    w-fit">
+            <div class=" hidden md:flex min-h-screen  flex-col content-center items-center w-15  bg-white ml-0">
+                <div>
+                    <img src="./A1.img/image.png" class="h-10 mt-4 w-10" alt="">
+                </div>
+                <div class="space-y-10">
+                    <div class=" flex content-center items-center p-2 bg-blue-500 rounded-xl mt-20">
+                        <img src="./A1.img/dashboard-svgrepo-com.svg" class="h-5 w-5">
+                    </div>
+                    <img src="./A1.img/document-svgrepo-com.svg" alt="" class="h-5 w-5">
+                    <img src="./A1.img/chart-square-svgrepo-com (1).svg" alt="" class="h-5 w-5">
+                    <img src="./A1.img/calender-svgrepo-com.svg" alt="" class="h-5 w-4">
+                    <img src="./A1.img/message-circle-dots-svgrepo-com.svg" alt="" class="h-5 w-5">
+                    <img src="./A1.img/line-chart-svgrepo-com.svg" alt="" class="h-5 w-5">
+                </div>
+            </div>
+            <div class="flex flex-1 space-y-6 flex-col">
+                <div class="bg-white rounded-2xl p-3 md:px-6 flex  flex-row   items-center justify-between mt-10">
+                    <div class="flex items-center space-x-2 w-full max-w-xs">
+                        <img src="./A1.img/search-svgrepo-com.svg" class="h-5 w-5">
+                        <span class="text-[#c0b5b5] font-semibold font-sans text-sm">Search...</span>
+                    </div>
+                    <div class="space-x-2 flex items-center">
+                        <img src="./A1.img/bell-svgrepo-com.svg" class="h-6 w-6 -ml-10">
+                        <img src="./A1.img/avatar-boy-svgrepo-com.svg" class="h-6 w-6 ">
+                    </div>
+                </div>
+                <div class=" flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <div class="font-sans font-bold text-3xl  ">
+                        Dashboard
+                    </div>
+                    <div class="flex gap-3 mt-4">
+                        <img src="./A1.img/calender-svgrepo-com.svg" class="h-5 w-5">
+                        <span class="font-semibold font-sans text-sm text-[#b4b5ba]">12 April 2026</span>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-3 justify-between gap-4">
+
+                    <div class="p-5  bg-[#b4c8fd] rounded-3xl flex flex-col justify-between h-40">
+
+                        <div class="w-10 h-10 rounded-lg bg-white flex justify-center items-center">
+                            <img src="./A1.img/gen-heart-rate-svgrepo-com.svg" alt="" class="h-7 w-7">
+                        </div>
+                        <div>
+                            <p class="font-bold font-sans text-lg">Heart Rate</p>
+                            <p>80 BPM</p>
+                        </div>
+                    </div>
+
+                    <div class="p-5 flex flex-col justify-between h-40   bg-[#bdebff] rounded-3xl">
+
+                        <div class="w-10 h-10 rounded-lg bg-white flex justify-center items-center">
+                            <img src="./A1.img/health-monitoring-svgrepo-com.svg" alt="" class="h-7 w-7">
+                        </div>
+                        <p class="mt-6 font-bold font-sans text-lg">Blood Pressure</p>
+
+                        <p>120/80 mmHG</p>
+
+                    </div>
+
+                    <div class=" p-5 flex flex-col justify-between h-40    bg-[#f3c6fd] rounded-3xl">
+
+                        <div class="w-10 h-10 rounded-lg bg-white flex justify-center items-center">
+                            <img src="./A1.img/cube-four-svgrepo-com.svg" alt="" class="h-7 w-7">
+                        </div>
+                        <p class="mt-6 font-bold font-sans text-lg">Glucose Level</p>
+
+                        <p>60 - 80 mgd/l</p>
+
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+
+                    <div class="bg-white p-5 rounded-2xl shadow-sm space-y-4">
+                        <div class="flex justify-between items-center">
+                            <h2 class="font-bold text-xl text-gray-900">Recommendation</h2>
+                            <img src="./A1.img/three-dots-svgrepo-com.svg" class="h-5 w-5 cursor-pointer">
+                        </div>
+
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-4">
+                                <img src="./A1.img/Gemini_Generated_Image_15h6ys15h6ys15h6.png"
+                                    class="h-12 w-12 rounded-lg object-cover shrink-0">
+                                <div>
+                                    <p class="font-bold text-sm text-gray-800 line-clamp-2">What is Arteriosclerosis and
+                                        How Do I Prevent It?</p>
+                                    <span class="text-xs text-gray-400 font-medium">12 April 2026</span>
+                                </div>
+                            </div>
+
+                            <hr class="border-gray-100">
+
+                            <div class="flex items-center gap-4">
+                                <img src="./A1.img/Gemini_Generated_Image_15h6ys15h6ys15h6 (1).png"
+                                    class="h-12 w-12 rounded-lg object-cover shrink-0">
+                                <div>
+                                    <p class="font-bold text-sm text-gray-800 line-clamp-2">What does a Cardiologist do?
+                                        How to Work with One</p>
+                                    <span class="text-xs text-gray-400 font-medium">14 April 2026</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-5 rounded-2xl shadow-sm space-y-4">
+                        <div class="flex justify-between items-center">
+                            <h2 class="font-bold text-xl text-gray-900">Treatment</h2>
+                            <img src="./A1.img/three-dots-svgrepo-com.svg" class="h-5 w-5 cursor-pointer">
+                        </div>
+
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-4">
+                                <div
+                                    class="h-12 w-12 bg-[#f1cafd] flex justify-center items-center rounded-2xl shrink-0">
+                                    <img src="./A1.img/capsule-f-svgrepo-com.svg" class="h-6 w-6">
+                                </div>
+                                <div>
+                                    <p class="font-bold text-sm text-gray-800">Vitamin A</p>
+                                    <p class="text-xs text-gray-400 font-medium">1 tablet twice a day</p>
+                                </div>
+                            </div>
+
+                            <hr class="border-gray-100">
+
+                            <div class="flex items-center gap-4">
+                                <div
+                                    class="h-12 w-12 bg-[#cde7f7] flex justify-center items-center rounded-2xl shrink-0">
+                                    <img src="./A1.img/capsule-f-svgrepo-com (1).svg" class="h-6 w-6">
+                                </div>
+                                <div>
+                                    <p class="font-bold text-sm text-gray-800">Vitamin A</p>
+                                    <p class="text-xs text-gray-400 font-medium">1 tablet twice a day</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="w-full lg:w-80   space-y-6 ">
+
+            <div class="bg-white p-5 rounded-3xl border border-gray-100 shadow-sm relative overflow-hidden">
+                <div class="absolute left-0 top-6 w-1 h-6 bg-blue-600 rounded-r-full"></div>
+                <div class="flex items-center justify-between pl-2 mb-4">
+                    <h3 class="text-lg font-bold text-gray-900">Doctors</h3>
+                    <a href="#" class="text-xs font-semibold text-blue-600 flex items-center gap-1">
+                        See all
+                        <img class="h-3 w-3" src="./A1.img/arrow-upward-svgrepo-com.svg" alt="">
+                    </a>
+                </div>
+                <div class="grid grid-cols-4 gap-2 text-center">
+                    <div class="flex flex-col items-center">
+                        <img src="./A1.img/OIP (1).webp" class="h-10 w-10 rounded-full object-cover">
+                        <span class="text-[11px] font-medium text-gray-400 mt-1">Aurélien</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="./A1.img/OIP (2).webp" class="h-10 w-10 rounded-full object-cover">
+                        <span class="text-[11px] font-medium text-gray-400 mt-1">Aurélien</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="./A1.img/OIP (3).webp" class="h-10 w-10 rounded-full object-cover">
+                        <span class="text-[11px] font-medium text-gray-400 mt-1">Aurélien</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="./A1.img/OIP.webp" class="h-10 w-10 rounded-full object-cover">
+                        <span class="text-[11px] font-medium text-gray-400 mt-1">Aurélien</span>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="bg-white p-5 rounded-3xl border border-gray-100 shadow-sm relative overflow-hidden">
+                <div class="absolute left-0 top-6 w-1 h-6 bg-blue-600 rounded-r-full"></div>
+                <div class="flex items-center justify-between pl-2 mb-4">
+                    <h3 class="text-lg font-bold text-gray-900">Details</h3>
+                    <a href="#" class="text-xs font-semibold text-blue-600 flex items-center gap-1">
+                        See all
+                        <img class="h-3 w-3" src="./A1.img/arrow-upward-svgrepo-com.svg" alt="">
+                    </a>
+                </div>
+                <div class="grid grid-cols-3 gap-2 text-center">
+                    <div class="flex flex-col">
+                        <span class="text-xs font-medium text-gray-400">Blood</span>
+                        <span class="text-base font-extrabold text-gray-900">A+</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-xs font-medium text-gray-400">Height</span>
+                        <span class="text-base font-extrabold text-gray-900">170 cm</span>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-xs font-medium text-gray-400">Weight</span>
+                        <span class="text-base font-extrabold text-gray-900">70 kg</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col gap-4 bg-gray-900 text-white rounded-3xl p-6 shadow-md">
+                <div>
+                    <img src="./A1.img/rocket-svgrepo-com.svg" class="h-8 w-8" alt="Rocket">
+                </div>
+                <div class="space-y-1">
+                    <h2 class="font-bold text-xl">Upgrade to Pro</h2>
+                    <p class="text-xs text-gray-400 leading-relaxed">Let's maintain all of the medical details on this
+                        dashboard</p>
+                </div>
+                <div class="pt-2">
+                    <button
+                        class="bg-white text-blue-600 font-bold px- py-2.5 rounded-xl text-sm w-full hover:bg-gray-100 transition">Get
+                        Started</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>

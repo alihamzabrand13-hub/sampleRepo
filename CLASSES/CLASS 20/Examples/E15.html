@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+    <form>
+        <div class="flex flex-col space-x-4">
+
+            <label for="input1" class="block mb-2">Input 1:</label>
+
+            <input type="text" id="input1"
+                class="peer/name p-2 border border-gray-300 focus:outline-none focus:ring focus:ring-blue-400 focus:ring-opacity-50"
+                placeholder="Enter text">
+            <span class="invisible peer-focus/name:visible text-pink-600">Name Required</span>
+
+            <label for="input2" class="block mb-2">Input 2:</label>
+
+            <input type="text" id="input2"
+                class="peer/email p-2 border border-gray-300 focus:outline-none focus:ring focus:ring-blue-400 focus:ring-opacity-50"
+                placeholder="Required" required>
+            <span class="invisible peer-required/email:visible text-pink-600">Email Required</span>
+
+            <label for="input3" class="block mb-2">Input 3:</label>
+
+            <input type="text" id="input3"
+                class="peer p-2 border border-gray-300 focus:outline-none focus:ring focus:ring-blue-400 peer disabled:opacity-50"
+                placeholder="Disabled" disabled>
+
+
+        </div>
+        <button type="submit"
+            class="bg-blue-500 m-5 text-white py-2 px-4 rounded hover:bg-blue-700 focus:outline-none">Sumbit</button>
+    </form>
+</body>
+
+</html>

@@ -1,0 +1,31 @@
+.font {
+    font-family: consolas;
+    font-size: 100px;
+    font-style: italic;
+    font-weight: lighter;
+    color: blue;
+}
+
+h2 {
+    text-align: center;
+}
+
+h3 {
+    text-align: left;
+}
+
+h4 {
+    text-align: right;
+}
+
+p {
+    text-transform: uppercase;
+    text-decoration: line-through;
+}
+
+span {
+    letter-spacing: 8px;
+    line-height: 50px;
+    word-spacing: 20px;
+    white-space: pre;
+}

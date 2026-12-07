@@ -1,0 +1,11 @@
+.text2 {
+    font-size: 100px;
+    font-weight: bolder;
+    background: url(./Images/Gemini_Generated_Image_5yhyts5yhyts5yhy-removebg-preview.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 0px;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}

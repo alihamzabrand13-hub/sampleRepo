@@ -1,0 +1,18 @@
+.box{
+    width: 100px;
+    height: 100px;
+    background-color: aliceblue;
+    border: 1px solid red;
+    margin: 10px;
+}
+.cont{
+    background-color: rgb(6, 6, 92);
+    padding: 10px;
+}
+#box2{
+    position: relative;
+    top: 0px;
+    bottom: 0px;
+    left: 50px;
+    right: 0px;
+}

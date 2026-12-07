@@ -1,0 +1,16 @@
+{
+    "name":"Welcome",
+    "short_name":"SKILLS",
+    "start_url":"http://127.0.0.1:5500/FRONTED/class39/example/E1.html",
+    "display":"standalone",
+    "background_color":"#03aef0",
+    "theme_color": "#0dd663",
+    "icons":[{
+        "src":"./CLASSES/CLASS 39/Examples/image.png",
+        "sizes": "512x512"
+    }],
+    "scope":"/",
+    "description":"Fake world",
+    "lang":"en-us"
+    
+}

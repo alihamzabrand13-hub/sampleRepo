@@ -1,0 +1,11 @@
+.cont {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.item {
+    background-color: #3498db;
+    color: white;
+    font-size: 8px;
+    padding: 20px;
+}

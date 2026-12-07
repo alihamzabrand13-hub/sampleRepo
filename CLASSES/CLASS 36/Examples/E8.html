@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="cont">
+      <h2>Print Specific Page</h2>
+      <p>This is the content of the HTML document.</p>
+      <button id="print">Print as</button>
+    </div>
+
+    <div class="print-only">
+      <h2>Printed Page Header</h2>
+      <p>This is the Section that will be printed.</p>
+    </div>
+    <style>
+      .cont {
+        margin-top: 50px;
+      }
+      .print-only {
+        display: none;
+      }
+      @media print {
+        .print-only {
+          display: block;
+        }
+        .cont {
+        display: none;
+      }
+      }
+      
+    </style>
+    <script src="./print.js"></script>
+  </body>
+</html>

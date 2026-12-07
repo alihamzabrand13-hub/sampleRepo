@@ -1,0 +1,16 @@
+.btn{
+    width: 200px;
+    background-color: white;
+    border: 1px solid #00c34e;
+    color: #00c34e;
+    margin: auto;
+    font-size: 10px;
+    text-align: center;
+    cursor: pointer;
+    border-radius: 50px;
+}
+.btn:hover{
+    background-color: #00c34e;
+    color: #e0e9e4;
+    border-color: #00c34e;
+}

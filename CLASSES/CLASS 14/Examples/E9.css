@@ -1,0 +1,23 @@
+:root{
+    --bg-color:#f0f9ff;
+    --text-color:#000000;
+}
+:root{
+--btn-width:100px;
+--btn-height:30px;
+--btn-color:#006cfa;
+--btn-txt-color:#ffffff;
+--border-radius:5px:
+}
+body{
+    margin: 50px;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+.btn{
+background-color: var(--btn-color);
+color: var(--btn-txt-color);
+border-radius: var(--border-radius);
+width: var(--btn-width);
+height: var(--btn-height);
+}

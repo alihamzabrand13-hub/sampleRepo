@@ -1,0 +1,8 @@
+.card {
+    width: 100px;
+    height: 100px;
+    background-color: #061648;
+    border-radius: 10px;
+    color: white;
+    transform: translate(50px, 50px);
+}

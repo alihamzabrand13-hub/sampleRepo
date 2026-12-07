@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+<body>
+    <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+        <br><br>
+
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="name" pattern=".+@[a-z]{2,}" placeholder="Enter ypur email" required>
+        <br><br>
+
+
+        <label for="message">Message:</label>
+        <textarea name="message" id="message" rows="4" cols="19"></textarea>
+        <br><br>
+
+
+        <label for="Subscribe">Subscribe to newsletter</label>
+        <input type="checkbox" id="Subscribe" required>
+        <br>
+
+
+        <label for="gender">Gender:</label>
+        <br><br>
+
+        <label for="male">Male</label>
+        <input type="radio" id="male" name="male">
+        <br><br>
+
+
+        <label for="female">Female</label>
+        <input type="radio" id="female" name="female">
+        <br><br>
+
+
+        <label> Choose Option </label>
+        <select>
+            <option> A </option>
+            <option> B </option>
+            <option> C </option>
+        </select>
+        <br><br>
+
+
+        <input type="submit">
+    </form>
+</body>
+</html>

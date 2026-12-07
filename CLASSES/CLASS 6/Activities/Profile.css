@@ -1,0 +1,90 @@
+.a1{
+    margin-left: 1px;
+}
+#a1{
+    margin-left: 62px;
+    margin-top: -82px;
+    background-color: white;
+    padding-left: 13px;
+    height: 57px;
+    
+}
+.a2{
+    margin-top: -10px;
+    color: gray;
+    
+    font-size: 14px;
+}
+#a2{
+    margin-top: 5px;
+    background-color:white;
+    height: auto;
+    padding: 10px;
+}
+.b1{
+    margin-left: 10px;
+
+}
+.b2{
+    margin-left: 45px;
+    margin-top: -22px;
+    font-size: 15px;
+}
+.b3{
+    margin-left: 350px;
+    margin-top: -20px;
+    font-size: 20px;
+    color: gray;
+}
+.c1{
+     margin-left: 10px;
+     margin-top: 15px;
+}
+.c2{
+    margin-left: 45px;
+    margin-top: -22px;
+    font-size: 15px;
+}
+.c3{
+    margin-left: 350px;
+    margin-top: -20px;
+    font-size: 20px;
+    color: gray;
+}
+.d1{
+     margin-left: 10px;
+     margin-top: 15px;
+}
+.d2{
+    margin-left: 45px;
+    margin-top: -22px;
+    font-size: 15px;
+}
+.d3{
+    margin-left: 350px;
+    margin-top: -20px;
+    font-size: 20px;
+    color: gray;
+}
+.e1{
+    margin-left: 10px;
+     margin-top: 15px;
+}
+.e2{
+     margin-left: 47px;
+    margin-top: -22px;
+     font-size: 15px;
+}
+.e3{
+    margin-left: 350px;
+    margin-top: -20px;
+    font-size: 20px;
+    color: gray;
+}
+#main{
+    height: auto;
+    padding: 5px;
+    width: 400px;
+    background-color: gainsboro;
+    border-radius: 10px;
+}

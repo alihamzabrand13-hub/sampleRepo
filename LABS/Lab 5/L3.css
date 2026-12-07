@@ -1,0 +1,67 @@
+body {
+    display: flex;
+    justify-content: center;
+}
+.cont{
+    background-color: #fafafa; 
+    height: 200px;
+    width: 430px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    padding: 7px;
+   
+}
+#t1{
+    font-family: sans-serif;
+    font-weight: 500;
+}
+#Men{
+    display: flex;
+     flex-wrap: wrap;
+    flex-direction: row;
+    gap: 8px;
+}
+#M1{
+    margin-top: 10px;
+}
+#i2{
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+    height: 65px;
+    width: 101px;
+    margin-top: -10px;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+}
+#t2{
+    font-size: 10px;
+    font-family: sans-serif;
+    color: #aaadb2;
+}
+#ic1{
+    display: flex;
+    flex-direction: column;
+}
+#t3{
+    font-size: 10px;
+    color: #bbbbbb;
+    margin-top: 5px;
+}
+#r1{
+    display: flex;
+    gap: 15px;
+    margin-top: 8px;
+}
+
+#ic2{
+    display: flex;
+    flex-direction: column;
+}
+#t4{
+    font-size: 10px;
+    color: #bbbbbb;
+    margin-top: 5px;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div class="flex flex-wrap gap-1">
+        <div class="w-[600px] p-4 bg-green-300 first:bg-blue-200">
+            first Child
+        </div>
+        <div class="w-[600px] p-4 bg-green-300">
+            Second Child
+        </div>
+        <div class="w-[600px] p-4 bg-green-300 odd:bg-blue-400">
+            Third Child (odd)
+        </div>
+        <div class="w-[600px] p-4 bg-green-300 even:bg-blue-500">
+            Fourth Child (Even)
+        </div>
+        <div class="w-[600px] p-4 bg-green-300 last:bg-blue-600">
+            Fifth Child (Last)
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,23 @@
+.cont {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-areas: 'item2 item2 item2';
+    gap: 10px;
+    align-content: center;
+    justify-content: center;
+    height: 300px;
+    border: 1px solid;
+}
+
+.item {
+    background-color: #3498db;
+    color: white;
+    font-size: 18px;
+    text-align: center;
+    padding: 20px;
+    border: 1px solid black;
+}
+
+.item2 {
+    grid-area: item2;
+}

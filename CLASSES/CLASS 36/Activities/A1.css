@@ -1,0 +1,31 @@
+h3 {
+    font-family: sans-serif;
+    font-weight: 700;
+    color: rgb(35, 212, 212);
+}
+
+.b1 {
+    background-color: yellowgreen;
+    border: 2px solid red;
+    padding: 5px;
+}
+
+.b2 {
+    background-color: lightgrey;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.b3 {
+    background-color: red;
+    border-radius: 5px;
+
+    padding: 5px;
+    border-radius: 2px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  background-color: cornsilk;
+}

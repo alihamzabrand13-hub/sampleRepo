@@ -1,0 +1,6 @@
+ol li::marker{
+    color: red;
+}
+ul li::marker{
+    color: #90ee90;
+}

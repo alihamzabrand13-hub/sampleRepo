@@ -1,0 +1,147 @@
+.cont {
+    display: flex;
+    background-color: white;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#t1 {
+    font-size: 12px;
+    font-weight: 100;
+}
+
+#m1 {
+    background-color: aqua;
+    height: 52px;
+    width: 210px;
+    border-radius: 7px;
+    margin-top: 20px;
+}
+
+#i1 {
+    padding: 10px;
+    border-radius: 15px;
+}
+
+#t2 {
+    margin-top: -39px;
+    margin-left: 47px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+#t3 {
+    font-size: 9px;
+    color: #999999;
+    margin-left: 47px;
+    margin-top: -10px;
+}
+
+#i2 {
+    position: relative;
+    left: 187px;
+    top: -30px;
+}
+
+
+#m2 {
+    background-color: aqua;
+    height: 52px;
+    width: 210px;
+    border-radius: 7px;
+    margin-top: 20px;
+}
+
+#i3 {
+    padding: 10px;
+    border-radius: 15px;
+}
+
+#t4 {
+    margin-top: -39px;
+    margin-left: 47px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+#t5 {
+    font-size: 9px;
+    color: #999999;
+    margin-left: 47px;
+    margin-top: -10px;
+}
+
+#i4 {
+    position: relative;
+    left: 187px;
+    top: -30px;
+}
+
+
+#m3 {
+    background-color: aqua;
+    height: 52px;
+    width: 210px;
+    border-radius: 7px;
+    margin-top: 20px;
+}
+
+#i5 {
+    padding: 10px;
+    border-radius: 15px;
+}
+
+#t6 {
+    margin-top: -39px;
+    margin-left: 47px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+#t7 {
+    font-size: 9px;
+    color: #999999;
+    margin-left: 47px;
+    margin-top: -10px;
+}
+
+#i6 {
+    position: relative;
+    left: 187px;
+    top: -30px;
+}
+
+
+#m4 {
+    background-color: aqua;
+    height: 52px;
+    width: 210px;
+    border-radius: 7px;
+    margin-top: 20px;
+}
+
+#i7 {
+    padding: 10px;
+    border-radius: 15px;
+}
+
+#t8 {
+    margin-top: -39px;
+    margin-left: 47px;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+#t9 {
+    font-size: 9px;
+    color: #999999;
+    margin-left: 47px;
+    margin-top: -10px;
+}
+
+#i8 {
+    position: relative;
+    left: 187px;
+    top: -30px;
+}

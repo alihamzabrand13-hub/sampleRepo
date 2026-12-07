@@ -1,0 +1,169 @@
+body {
+    display: flex;
+    justify-content: center;
+}
+
+.cont {
+    background-color: #f8f8f8;
+    height: 220px;
+    width: 720px;
+    padding: 10px;
+}
+
+#t1 {
+    font-family: sans-serif;
+    font-weight: 700;
+}
+
+#i1 {
+    margin-left: 500px;
+}
+
+#Main {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+#card1 {
+    background-color: #ffffff;
+    height: 150px;
+    width: 320px;
+    margin-top: 20px;
+    border-radius: 20px;
+    padding-top: 30px;
+    padding-left: 30px;
+}
+
+#r1 {
+    display: flex;
+    flex-direction: row;
+    gap: 7px;
+}
+
+#t2 {
+    font-family: sans-serif;
+    font-weight: 600;
+}
+
+#t3 {
+    font-family: sans-serif;
+    font-size: 10px;
+    margin-top: 20px;
+    margin-left: -123px;
+    color: #d7dadd;
+}
+
+#i2 {
+    display: flex;
+    flex-direction: row;
+    gap: 1px;
+    margin-left: 170px;
+    margin-top: 15px;
+}
+
+#ic1 {
+    margin-top: -7px;
+}
+
+#r2 {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: row;
+}
+
+#t4 {
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: x-large;
+}
+
+#t5 {
+    font-family: sans-serif;
+    font-size: 15px;
+    margin-left: 10px;
+    margin-top: 5px;
+    color: #57d7d1;
+}
+
+#i3 {
+    margin-left: 55px;
+}
+
+#r3 {
+    display: flex;
+    flex-direction: row;
+    margin-top: 15px;
+    gap: 15px;
+}
+
+#c1 {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+#t6 {
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+#t7 {
+    font-family: sans-serif;
+    font-size: 10px;
+    margin-top: 2px;
+    font-weight: 600;
+    color: #e0e8fa;
+}
+
+#t13 {
+    font-family: sans-serif;
+    font-size: 12px;
+    margin-top: 20px;
+    margin-left: -135px;
+    color: #d7dadd;
+}
+
+#t15 {
+    font-family: sans-serif;
+    font-size: 15px;
+    margin-left: 10px;
+    margin-top: 5px;
+    color: #f06c3c;
+}
+
+#i13 {
+    margin-left: 90px;
+}
+
+#card2 {
+    background-color: #ffffff;
+    height: 150px;
+    width: 316px;
+    margin-top: 20px;
+    border-radius: 20px;
+    padding-top: 30px;
+    padding-left: 30px;
+}
+
+#t17 {
+    font-family: sans-serif;
+    font-size: 10px;
+    margin-top: 2px;
+    font-weight: 600;
+    color: #d4d5d9;
+}
+
+#card1:hover,
+#card2:hover {
+    background-color: #1a5cff;
+    color: white;
+}
+
+#card1:hover #t3,
+#card1:hover #t7,
+#card1:hover #t13,
+#card2:hover #t17 {
+    color: rgba(255, 255, 255, 0.7);
+}

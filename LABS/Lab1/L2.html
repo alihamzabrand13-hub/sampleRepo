@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+</head>
+
+<body>
+    <form>
+        <label for="em">Email:</label>
+        <input type="email" id="em" name="em" pattern=".+@[a-z]{2,}" placeholder="example@example.com" required>
+        <br><br>
+
+
+        <label for="password">Password:</label>
+        <input type="password" id="name" name="password" maxlength="8" pattern="[a-z]{1}[A-Z]{1}"
+            placeholder="At Least 8 character one uppercase letter and one lowercase letter" required>
+            <button>Login</button>
+    </form>
+</body>
+
+</html>

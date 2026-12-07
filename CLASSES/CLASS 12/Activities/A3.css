@@ -1,0 +1,154 @@
+body {
+    display: flex;
+    justify-content: center;
+    background-color: #1d1e22;
+}
+.r1{
+    display: flex;
+    flex-direction: row;
+    margin-top: 90px;
+    gap: 190px;
+}
+.M1{
+    height: 320px;
+    width: 100px;
+    background-image: linear-gradient(#fe0b51,#fe7531,#fe9913);
+    transform: skew(13deg);
+    border-radius: 5px;
+    transition: 0.5s;
+    box-shadow: 0 0 30px #fe0b51;
+}
+.card{
+    margin-left: -80px;
+    margin-top: 50px;
+    height: 180px;
+    width: 230px;
+    background: rgba(255, 255, 255, 0.05);
+    opacity: 9;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    /* transform: skewX(15deg); */
+    transition: 0.5s;
+}
+.t1{
+    margin-left: 20px;
+     color: white;
+    font-size: 25px;
+    font-weight: 500;
+}
+.t2{
+    margin-left: 20px;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: -15px;
+}
+.t3{
+    margin-left: 20px;
+    color: white;
+    font-weight: 500;
+    margin-top: -8px;
+    font-size: 14px;
+}
+.b1{
+    width: fit-content;
+    height: fit-content;
+    padding: 5px 5px;
+    margin-left: 20px;
+}
+.M2{
+    height: 320px;
+    width: 100px;
+    background-image: linear-gradient(#ee0b64,#b63ea0,#2393df);
+    transform: skew(13deg);
+    border-radius: 5px;
+    box-shadow: 0 0 30px #ee0b64;
+     transition: 0.5s;
+}
+.M3{
+    height: 320px;
+    width: 100px;
+    background-image: linear-gradient(#1ec6df,#39eb76,#44f922);
+    transform: skew(13deg);
+    border-radius: 5px;
+    box-shadow: 0 0 30px #1ec6df;
+     transition: 0.5s;
+}
+.M1:hover::before {
+    content: "";
+    position: relative;
+    top: -8px;
+    color: white;
+     background: rgba(255, 255, 255, 0.05);
+    padding: 15px 25px;
+    left: 20px;
+     opacity: 0.7;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.M2:hover::before {
+    content: "";
+    position: relative;
+    top: -8px;
+    color: white;
+     background: rgba(255, 255, 255, 0.05);
+    padding: 15px 25px;
+    left: 20px;
+     opacity: 0.7;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.M3:hover::before {
+    content: "";
+    position: relative;
+    top: -8px;
+    color: white;
+     background: rgba(255, 255, 255, 0.05);
+    padding: 15px 25px;
+    left: 20px;
+     opacity: 0.7;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.M1:hover::after {
+    content: "";
+    position: relative;
+    top: 60px;
+    color: white;
+     background: rgba(255, 255, 255, 0.05);
+    padding: 15px 25px;
+   left: 20px;
+     opacity: 0.7;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.M2:hover::after {
+    content: "";
+    position: relative;
+    top: 60px;
+    color: white;
+     background: rgba(255, 255, 255, 0.05);
+    padding: 15px 25px;
+    left: 20px;
+     opacity: 0.7;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.M3:hover::after {
+    content: "";
+    position: relative;
+    top: 60px;
+    color: white;
+     background: rgba(255, 255, 255, 0.05);
+    padding: 15px 25px;
+   left: 20px;
+     opacity: 0.7;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.M1:hover
+{
+    transform: skew(0deg);
+}
+.M2:hover
+{
+    transform: skew(0deg);
+}
+.M3:hover
+{
+    transform: skew(0deg);
+}

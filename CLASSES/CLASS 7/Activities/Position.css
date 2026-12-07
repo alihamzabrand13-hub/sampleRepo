@@ -1,0 +1,110 @@
+.main{
+    height: 79px;
+    padding: 5px;
+    width: 74%;
+    background-color: #f3f2f7;
+}
+#a1{
+    position: relative;
+    background-color: white;
+    border-radius: 10px;
+    left: 17px;
+    padding: 8px;
+    height: 60px;
+    width: 96%;
+}
+.A2{
+    position: relative;
+    top: 23px;
+    left: 8px;
+    height: 15px;
+    width: 25px;
+}
+#a2{
+    position: absolute;
+    left: 80px;
+    margin-top: -35px;
+    font-size: 14px;
+    font-weight: 60;
+}
+#a3{
+    position: absolute;
+    left: 80px;
+    margin-top: -50px;
+    font-size: 8px;
+    color: gray;
+    padding-top: 2px;
+}
+#a4{
+    position: relative;
+    left: 450px;
+    right: -400px;
+    margin-top: -48px;
+    background-color: #f1e4f8;
+    height: 22px;
+    width: 88px;
+    color: #aa52da;
+    border-radius: 7px;
+    padding-top: 5px;
+
+}
+#a5{
+    padding-left: 10px;
+    
+}
+#a6{
+    position: relative;
+    left: 35px;
+    bottom: 37px;
+     font-weight: 550;
+}
+#a7{
+    position: relative;
+    left: 550px;
+    margin-top: -28px;
+    background-color: #fcf3e4;
+    height: 22px;
+    width: 130px;
+    color: #ffc060;
+    border-radius: 7px;
+    padding-top: 5px;
+}
+#a8{
+    padding-left: 10px;
+}
+#a9{
+    position: relative;
+    left: 35px;
+    bottom: 37px;
+     font-weight: 550;
+}
+.iamges
+{
+    position: relative;
+    left: 720px;
+    bottom: 30px;
+    border: 1px solid black;
+    width: fit-content;
+    height: fit-content;
+}
+.img1{
+    border: 3px solid rgb(236, 230, 230);
+    border-radius: 10px;
+    position: absolute;
+    top: 0px;
+    left: 28px;
+}
+.img2{
+    border: 3px solid rgb(236, 230, 230);
+    border-radius: 10px;
+      position: absolute;
+    top: 0px;
+    left: 5px;
+
+}.img3{
+    border: 3px solid rgb(236, 230, 230);
+    border-radius: 10px;
+  position: absolute;
+    top: 0px;
+    left: -20px;
+}

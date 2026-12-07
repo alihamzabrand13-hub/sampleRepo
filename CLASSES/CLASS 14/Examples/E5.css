@@ -1,0 +1,10 @@
+.box {
+    height: 100px;
+    width: 100px;
+    border-radius: 5px;
+    filter: drop-shadow(5px 5px 1px rgba(0,0,0,0.5));
+    margin: 100px;
+    background: url('./Images/Gemini_Generated_Image_2aweoc2aweoc2awe-removebg-preview.png');
+    background-size: 100px;
+    background-repeat: no-repeat;
+}

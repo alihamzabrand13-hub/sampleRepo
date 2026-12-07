@@ -1,0 +1,23 @@
+.cont {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    border: 1px solid black;
+    padding: 10px;
+    height: 600px;
+    align-content: end;
+    margin: 100px;
+    align-items: center;
+    justify-content: center;
+}
+
+.item {
+    padding: 10px;
+    height: 200px;
+    width: 200px;
+    background-color: #3498db;
+    color: white;
+    align-items: center;
+    justify-content: center;
+}

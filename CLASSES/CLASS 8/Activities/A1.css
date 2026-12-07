@@ -1,0 +1,117 @@
+body {
+    display: grid;
+    grid-template-rows: auto;
+    justify-content: center;
+}
+.cont {
+    background-color: #f3f2f7;
+    height: 100px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    width: 900px;
+     
+
+}
+
+#M1 {
+    height: 90%;
+    width: 880px;
+    background-color: white;
+    display: grid;
+    grid-template-columns: 1cm 6fr 2fr 1fr 2fr;
+    align-items: center;
+    justify-items: center;
+    justify-content: center;
+    border-radius: 15px;
+}
+#ch1{
+    display: grid;
+    width: 10px ;
+    height: 10px; 
+}
+#box
+{
+    
+    height: 17px;
+    width: 17px;
+}
+#t1{
+    color: #b7b7b7;
+    font-size: 10px;
+}
+#t2{
+    font-family: sans-serif;
+    font-size: 15px;               
+}
+#i1{
+    background-color: #f1e4f8;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    height: 30px;
+    width: 85px;
+    align-items: center;
+    align-content: center;
+    padding-left: 10px;
+    border-radius: 10px;
+    gap: 0px;
+    margin-top: 16px;
+}
+#t3{
+    color: #ac55db;
+    font-family: serif;
+    font-size: 15px;
+}
+#i2{
+    background-color: #fcf3e4;
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    height: 30px;
+    width: 110px;
+    align-items: center;
+    align-content: center;
+    padding-left: 10px;
+    border-radius: 10px;
+    margin-left: -15px;
+    margin-top: 16px;
+}
+#t4{
+    color: #fec670;
+    font-family: serif;
+    font-size: 15px;
+}
+.iamges {
+    position: relative;
+    left: -30px;
+    bottom: 21px;
+    top: -13px;
+    width: fit-content;
+    height: fit-content;
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.img1 {
+    border: 3px solid rgb(236, 230, 230);
+    border-radius: 10px;
+    position: absolute;
+    top: 0px;
+    left: 28px;
+}
+
+.img2 {
+    border: 3px solid rgb(236, 230, 230);
+    border-radius: 10px;
+    position: absolute;
+    top: 0px;
+    left: 5px;
+}
+.img3 {
+    border: 3px solid rgb(236, 230, 230);
+    border-radius: 10px;
+    position: absolute;
+    top: 0px;
+    left: -20px;
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Authm System</title>
+    <link rel="stylesheet" href="./A1.css" />
+  </head>
+
+  <body>
+    <div id="authSection">
+      <h3>Log In / Sign Up</h3>
+      <form action="">
+        <label for="userInput">Username:</label>
+        <input
+          type="text"
+          id="userInput"
+          placeholder="Enter Username"
+          required
+        />
+        <br /><br />
+
+        <label for="input">E-Mail:</label>
+        <input
+          type="email"
+          id="emailInput"
+          placeholder="example@gmail.com"
+          required
+        />
+        <br />
+        <br />
+
+        <label for="password">Password:</label>
+        <input
+          type="password"
+          id="passInput"
+          placeholder="Enter Your Password"
+          required
+        />
+        <br /><br />
+        <button class="b1" type="button" onclick="signUP()">
+          Sign Up
+        </button>
+        <button class="b2" type="button" onclick="LogIn()">
+          Log In
+        </button>
+        <button class="b3" type="button" onclick="Logout()">LOG out</button>
+
+        <input type="checkbox" id="remCheck" />
+        <label for="remCheck">Remember Me</label>
+        <br /><br />
+      </form>
+    </div>
+    <div id="welcomeSection" style="display: none">
+      <h2 id="welcomeText"></h2>
+      <button class="b3" type="button" onclick="Logout()">LOG out</button>
+    </div>
+    <script src="./A1.js"></script>
+  </body>
+</html>

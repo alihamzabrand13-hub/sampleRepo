@@ -1,0 +1,11 @@
+.cont {
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.item {
+    padding: 10px;
+    background-color: #3498db;
+    color: white;
+    margin: 10px;
+}

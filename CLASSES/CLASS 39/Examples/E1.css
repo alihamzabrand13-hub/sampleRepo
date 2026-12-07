@@ -1,0 +1,15 @@
+input{
+  outline: 2px solid green;
+  border: none;
+  padding: 10px;
+  letter-spacing: 1px;
+  border-radius: 5px;
+}
+body{
+   width: 96vw;
+   height: 96vh;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+ }

@@ -1,0 +1,13 @@
+.box {
+    width: 40px;
+    height: 40px;
+    background-color: blueviolet;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
+    color: white;
+}
+
+.cont > .box{
+    background-color: brown;
+}

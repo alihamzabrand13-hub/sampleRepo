@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2563eb" />
+  <title>Society PWA App</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="A1.css" />
+</head>
+<body>
+
+  <div class="app-container">
+    <!-- Top Header -->
+    <header class="app-header">
+      <h1>Society Care</h1>
+      <button id="logout-btn" class="btn-danger hidden" onclick="logout()">Logout</button>
+    </header>
+
+    <!-- 1. AUTH SCREEN (Login & Register) -->
+    <section id="auth-screen" class="screen">
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchAuthTab('user-login')">User Login</button>
+        <button class="tab-btn" onclick="switchAuthTab('admin-login')">Admin Login</button>
+        <button class="tab-btn" onclick="switchAuthTab('register')">Register</button>
+      </div>
+
+      <!-- User Login Form -->
+      <form id="user-login-form" class="card form-box" onsubmit="handleUserLogin(event)">
+        <h2>User Login</h2>
+        <input type="email" id="u-login-email" placeholder="Email" required />
+        <input type="password" id="u-login-pass" placeholder="Password" required />
+        <button type="submit" class="btn-primary">Login</button>
+      </form>
+
+      <!-- Admin Login Form -->
+      <form id="admin-login-form" class="card form-box hidden" onsubmit="handleAdminLogin(event)">
+        <h2>Admin Login</h2>
+        <p class="hint">Default: admin@society.com / admin123</p>
+        <input type="email" id="a-login-email" placeholder="Admin Email" required />
+        <input type="password" id="a-login-pass" placeholder="Admin Password" required />
+        <button type="submit" class="btn-primary">Login as Admin</button>
+      </form>
+
+      <!-- Register User Form -->
+      <form id="register-form" class="card form-box hidden" onsubmit="handleRegister(event)">
+        <h2>Register User</h2>
+        <input type="text" id="reg-name" placeholder="Full Name" required />
+        <input type="email" id="reg-email" placeholder="Email" required />
+        <input type="password" id="reg-pass" placeholder="Password" required />
+        
+        <label>Select Department</label>
+        <select id="reg-dept" required></select>
+
+        <label>Select Role</label>
+        <select id="reg-role" required></select>
+
+        <button type="submit" class="btn-primary">Register</button>
+      </form>
+    </section>
+
+    <!-- 2. ADMIN DASHBOARD -->
+    <section id="admin-screen" class="screen hidden">
+      <div class="card">
+        <h2>Define User Role</h2>
+        <div class="inline-form">
+          <input type="text" id="new-role-input" placeholder="e.g., Plumber, Guard" />
+          <button onclick="addRole()" class="btn-primary">Add</button>
+        </div>
+        <div id="roles-list" class="badge-list"></div>
+      </div>
+
+      <div class="card">
+        <h2>Define Department</h2>
+        <div class="inline-form">
+          <input type="text" id="new-dept-input" placeholder="e.g., Water, Billing" />
+          <button onclick="addDepartment()" class="btn-primary">Add</button>
+        </div>
+        <div id="depts-list" class="badge-list"></div>
+      </div>
+
+      <div class="card">
+        <h2>Registered Users</h2>
+        <div id="users-list"></div>
+      </div>
+    </section>
+
+    <!-- 3. USER DASHBOARD (Ticket CRUD) -->
+    <section id="user-screen" class="screen hidden">
+      <div class="user-banner card">
+        <h3 id="welcome-user">Welcome</h3>
+        <span id="user-meta" class="badge"></span>
+      </div>
+
+      <!-- Create / Update Ticket Form -->
+      <form id="ticket-form" class="card form-box" onsubmit="handleTicketSubmit(event)">
+        <h2 id="ticket-form-title">Create Ticket</h2>
+        <input type="hidden" id="edit-ticket-id" />
+        
+        <input type="text" id="ticket-name" placeholder="Ticket Title (e.g., Street light off)" required />
+        
+        <label>Department</label>
+        <select id="ticket-dept" required></select>
+        
+        <textarea id="ticket-desc" rows="3" placeholder="Describe the issue..." required></textarea>
+        
+        <div class="form-actions">
+          <button type="submit" id="ticket-submit-btn" class="btn-primary">Submit Ticket</button>
+          <button type="button" id="cancel-edit-btn" class="btn-secondary hidden" onclick="resetTicketForm()">Cancel</button>
+        </div>
+      </form>
+
+      <!-- Tickets List -->
+      <div class="tickets-section">
+        <h2>My Tickets</h2>
+        <div id="tickets-list"></div>
+      </div>
+    </section>
+  </div>
+
+  <script src="App.js"></script>
+</body>
+</html>

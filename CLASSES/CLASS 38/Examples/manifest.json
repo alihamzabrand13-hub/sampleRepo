@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Color Picker App",
+  "description": "An application for picking colors from the screen",
+  "version": "1.0",
+  "permissions": ["clipboardWrite"],
+  "action": {
+    "default_popup": "E2.html"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}

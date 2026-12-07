@@ -1,0 +1,35 @@
+.contianer{
+    position: absolute;
+    perspective: 1000px;
+    margin: 150px;
+    transform-style:preserve-3d;
+    transform: rotateX(-20deg) rotateY(-20deg);
+    
+}
+.card{
+    position: absolute;
+    height: 100px;
+    width: 100px;
+    background-color: #8a2be2;
+    color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+#Front{
+transform: translateZ(50px);
+}
+#Back{
+    transform: rotateY(180deg) translateZ(50px);
+}
+#Top{
+    transform: rotateX(90deg)  translateZ(50px);
+}
+#Bottom{
+    transform: rotateX(-90deg) translateZ(50px);
+}
+#Left{
+    transform: rotateY(-90deg) translateZ(50px);
+}
+#Right{
+    transform: rotateY(90deg) translateZ(50px);
+}

@@ -1,0 +1,13 @@
+.a1 {
+    background-color: darkgrey;
+    height: 15px;
+    width: 300px;
+    border-radius: 5px;
+}
+
+.a2 {
+    background-color: brown;
+    height: 100%;
+    width: 0%;
+    transition: width 0.5s linear;
+}

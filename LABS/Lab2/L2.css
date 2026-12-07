@@ -1,0 +1,307 @@
+.Menu1{
+    margin-top: 20px;
+    height: 124px;
+    width: 175px;
+    background-color: #f3f2f7;
+    padding-top: 4px;
+}
+#a1{
+    font-weight: bolder;
+    background-color: white;
+}
+#a2{
+    font-size: 8px;
+    color: #e0e0e0;
+}
+.M1{
+    margin-top: -30px;
+}
+#txt{
+    color: white;
+    background-color: #0029ff;
+    margin-left: 815px;
+    margin-top: -1000px;
+}
+#a3{
+    margin-top: -3px;
+    background-color: white;
+    height: 120px;
+    width: 170px;
+    margin-left: 3px;
+}
+#a4{
+    margin-left: 13px;
+    margin-top: 10px;
+}
+#a5{
+    margin-left: 13px;
+    color: #515663;
+}
+#a6{
+    margin-left: 13px;
+    font-size: 8px;
+    margin-top: -17px;
+}
+#a7{
+    color: #ece7fe;
+}
+#btn{
+    background-color: #ece7fa;
+    cursor: pointer;
+    padding: 6px;
+    
+}
+#btn:hover{
+    background-color: #0029ff;
+    border-color: #0029ff;
+}
+#a3:hover{
+    border:solid 2px #0029ff ;
+}
+#p1:hover{
+    color: white;
+}
+#btn:hover{
+    color: gainsboro;
+}
+.Menu2{
+    margin-top: 20px;
+    height: 123px;
+    width: 175px;
+    background-color: #f3f2f7;
+    padding-top: 4px;
+    margin-left: 190px;
+    margin-top: -128px;
+}
+
+#b3{
+    background-color: white;
+    margin-top: -3px;
+    height: 120px;
+    width: 170px;
+    margin-left: 3px;
+}
+#b4{
+    margin-left: 13px;
+    margin-top: 3px;
+    margin-top: -5px;
+}
+#b5{
+    margin-left: 13px;
+    color: #515663;
+}
+#b6{
+    margin-left: 13px;
+    font-size: 8px;
+    margin-top: -17px;
+}
+#b7{
+    color: #ece7fe;
+}
+#btn1{
+    background-color: #ece7fa;
+    cursor: pointer;
+    padding: 6px;
+    
+}
+#btn1:hover{
+    background-color: #0029ff;
+    border-color: #0029ff;
+}
+#b3:hover{
+    border:solid 2px #0029ff ;
+}
+#btn1:hover{
+    color: gainsboro;
+}
+
+.Menu3{
+    margin-top: 20px;
+    height: 123px;
+    width: 175px;
+    background-color: #f3f2f7;
+    padding-top: 4px;
+    margin-left: 380px;
+    margin-top: -128px;
+}
+
+#c3{
+    background-color: white;
+    margin-top: -3px;
+    height: 120px;
+    width: 170px;
+    margin-left: 3px;
+}
+#c4{
+    margin-left: 13px;
+    margin-top: 11px;
+    background-color: black;
+}
+#c5{
+    margin-left: 13px;
+    color: #515663;
+}
+#c6{
+    margin-left: 13px;
+    font-size: 8px;
+    margin-top: -17px;
+}
+#c7{
+    color: #ece7fe;
+}
+#btn2{
+    background-color: #ece7fa;
+    cursor: pointer;
+    padding: 5px;
+    
+}
+#btn2:hover{
+    background-color: #0029ff;
+    border-color: #0029ff;
+}
+#c3:hover{
+    border:solid 2px #0029ff ;
+}
+#btn2:hover{
+    color: gainsboro;
+}
+
+.Menu4{
+    margin-top: 20px;
+    height: 123px;
+    width: 175px;
+    background-color: #f3f2f7;
+    padding-top: 4px;
+    margin-left: 570px;
+    margin-top: -128px;
+}
+
+#d3{
+    background-color: white;
+    margin-top: -3px;
+    height: 120px;
+    width: 170px;
+    margin-left: 3px;
+}
+#d4{
+    margin-left: 13px;
+    margin-top: 12px;
+    background-color: #191244;
+}
+#d5{
+    margin-left: 13px;
+    color: #515663;
+}
+#d6{
+    margin-left: 13px;
+    font-size: 8px;
+    margin-top: -17px;
+}
+#d7{
+    color: #ece7fe;
+}
+#btn3{
+    background-color: #ece7fa;
+    cursor: pointer;
+    padding: 5px;
+    
+}
+#btn3:hover{
+    background-color: #0029ff;
+    border-color: #0029ff;
+}
+#d3:hover{
+    border:solid 2px #0029ff ;
+}
+#btn3:hover{
+    color: gainsboro;
+}
+
+
+
+.Menu5{
+    margin-top: 20px;
+    height: 123px;
+    width: 175px;
+    background-color: #f3f2f7;
+    padding-top: 4px;
+    margin-left: 760px;
+    margin-top: -128px;
+}
+
+#e3{
+    background-color: white;
+    margin-top: -3px;
+    height: 120px;
+    width: 170px;
+    margin-left: 3px;
+}
+#e4{
+    margin-left: 13px;
+    margin-top: 10px;
+    background-color: #191244;
+}
+#e5{
+    margin-left: 13px;
+    color: #515663;
+}
+#e6{
+    margin-left: 13px;
+    font-size: 8px;
+    margin-top: -17px;
+}
+#e7{
+    color: #ece7fe;
+}
+#btn4{
+    background-color: #ece7fa;
+    cursor: pointer;
+    padding: 5px;
+    
+}
+#btn4:hover{
+    background-color: #0029ff;
+    border-color: #0029ff;
+}
+#e3:hover{
+    border:solid 2px #0029ff ;
+}
+#btn4:hover{
+    color: gainsboro;
+}
+#i1{
+    margin-left: 145px;
+    margin-top: -22px;
+}
+#i1:hover{
+    color: gray;
+}
+#i2{
+    margin-left: 145px;
+    margin-top: -22px;
+}
+#i2:hover{
+    color: gray;
+}
+#i3{
+    margin-left: 145px;
+    margin-top: -22px;
+}
+#i3:hover{
+    color: gray;
+}
+#i4{
+    margin-left: 145px;
+    margin-top: -22px;
+}
+#i4:hover{
+    color: gray;
+}
+#i5{
+    margin-left: 145px;
+    margin-top: -22px;
+}
+#i5:hover{
+    color: gray;
+}
+

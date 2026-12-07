@@ -1,0 +1,19 @@
+.cont {
+    background-color: rgb(6, 6, 92);
+    padding: 10px;
+    position: relative;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: aliceblue;
+    border: 1px solid red;
+    margin: 10px;
+}
+
+#box3 {
+    position: absolute;
+    top: 135px;
+    left: 150px;
+}

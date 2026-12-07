@@ -1,0 +1,9 @@
+.cont {
+    position: relative;
+    background-color: rgb(0, 255, 234);
+}
+
+.image {
+    object-fit: cover;
+    mix-blend-mode: multiply;
+}

@@ -1,0 +1,12 @@
+.block{
+    display: block;
+    visibility: hidden;
+    width: 100px;
+    height: 100px;
+    background-color: aliceblue;
+    margin: 10px;
+}
+.cont{
+background-color: rgb(83, 83, 211);
+padding: 10px;
+}

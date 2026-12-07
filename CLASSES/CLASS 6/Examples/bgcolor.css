@@ -1,0 +1,10 @@
+.design {
+    border: 2px solid olive;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    margin: 100px;
+    padding: 100px;
+    background-color: black;
+    color: white;
+}

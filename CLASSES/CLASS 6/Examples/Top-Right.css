@@ -1,0 +1,13 @@
+.design {
+    border: 2px solid black;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    margin: 100px;
+    padding: 100px;
+    background-color: black;
+    color: white;
+    background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAM8AAACUCAMAAAADFo1ZAAAAclBMVEX/////AAD/5eX/Dg7/uLj/Ghr/8vL/+vr/6+v/3t7/9vb/dnb/W1v/7+//eXn/e3v/wMD/ior/Pz//Njb/yMj/cHD/kpL/rKz/aWn/T0//SUn/19f/tLT/np7/jo7/Li7/YmL/JSX/mJj/goL/paX/z89jr95xAAADm0lEQVR4nO2b646qMBCAgQKlXCwCwmK5VfD9X/GUY8y6OXtiQTuimS/ZHwokfCu00+mMZSEIgiAIgiAIgiAIgiAIgiAIgiAIgiDGoIpQ4ftJEtzgBEmS+P58KFSnvPo2/wulieM4QpyLInWbpmrb9tTt9904ch4dosMhiqLLH+d8HNWhfanOqZrGTdNCCKGu3ogeZWlV8t3XMAx1fcyyvJdSeoQQ+w7E89SZfZ4d67pWV0fRWFYpe60Vm6I6l/duXRuZ19HEXmbj8Nx7mssVL+POa3Qq+XSZC7J6hU5nyGamg9cZDerY9gitk94dwB6CpLA6Tm1Ux7Zj2EGhff7A9hOvhdQJBsM6tj0EgD5pbtwnh3yDjD9usA9cGBnXse0oBPNhMYBPDBfIFUcAn2MB5tNIAJ/eBfOpzA8HakAAi0ppaTbYuUBOUGs7WgLo2HYJ5RPuQXz2UAN2wjXviIzZAz482ZwPE6Xcvk+gGx4Qx/LTr7U+EVREGhz0fSzLb1Y+dAcoH6a7WiCXRVmwbvwYoAKepT7qCt1f9CU+QjccJd+L5qZePAfHYsM+VtguTT6C+RS6Lzj5kdQQXb/IJ4MKsFf6WGG6k5/ko2biakEi5Q18LMpa7dkoh/JJdd+Df32UkdCdjXqoDI+rO1D95qMChkJvNpJQC9QHfZRRpfMLe2/jo5f/fh+f0JUaV7+LDxV6mxPv4UOFbvbhHXwoq7TnnzfwSdwFmeLN+9CUL4lIwXxSucpHnJbtGsH5rIl3guq4cP0DFr8Vuv/nGx/3KJfZbDq+FnxFBh/M56y7/XPN75xW7UeA+SzLH9C1m8f1FvMhYbF6bxIsH6Kff2OsXJYDuQUs/6afv+4e2WgFy1/7Zmurrow+kE9osvTtmw5qP4uePmv/1Fyl5S2AVZcA5UigBUnaAcIjHM9gPp9Wv0N3AD47wFJ5gAGOnOB0Pq4+MTD/AsWQ9aOW8YokUkLqWMz0A5cDt5lUhn0mWB3LMlsSG4H3NVGTi4bxFW1ak6mqSw/8YbsQcPn8YY5IDjpS/8Bp5/65Z0mRuX+ufVG32ZWgqEo+DPHf7sYs73vpeRr9jeoM4kmv73N1VVbX8TDwshJQJXx3oNRnTBRF4bpNNU1z8ynfKb5mhvjKMKiPB/U933f7rpymqXFdddWZMX8j/ae/MvcH+zOXrmB2xXHUx2Q+MJ+xYQEEQRAEQRAEQRAEQRAEQRAEQRAEQRBka/wBrF5GuFEemVQAAAAASUVORK5CYII=);
+    background-repeat: no-repeat;
+    background-position: top right;
+}

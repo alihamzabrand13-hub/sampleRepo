@@ -1,0 +1,9 @@
+.card {
+    width: 100px;
+    height: 100px;
+    background-color: #061648;
+    border-radius: 10px;
+    color: white;
+    transform: matrix(1, 0.5, -0.5, 1, 30, 10);
+    margin: 100px;
+}

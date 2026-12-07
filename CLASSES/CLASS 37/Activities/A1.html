@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Screen Sharing</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-slate-900 text-white p-6">
+
+    <!-- Login / Sign Up Section -->
+    <div id="authBox">
+      <h2 class="font-extrabold text-yellow-200 text-2xl">Log In / Sign Up</h2>
+      <br>
+      <form action="" onsubmit="return false;">
+        <label for="emailInput" class="text-blue-400">E-Mail:</label>
+        <input class="bg-green-300 text-black px-2 py-1 rounded-sm" type="email" id="emailInput" placeholder="exampl@" />
+        <br><br>
+        <label for="passInput" class="text-blue-400">Password:</label>
+        <input type="password" class="bg-fuchsia-500 text-white px-2 py-1 rounded-sm" id="passInput" placeholder="Enter Your Password" />
+        <br><br>
+        <button class="bg-amber-300 text-black p-2 rounded-md" type="button" onclick="signUP()">Sign Up</button>
+        <button class="bg-slate-400 text-black p-2 rounded-md" type="button" onclick="LogIn()">Log In</button>
+      </form>
+    </div>
+
+    <div id="mainApp" style="display: none;">
+      <h2 id="welcomeText" class="font-extrabold text-yellow-200 text-2xl mb-3">Welcome!</h2>
+
+      <div class="mb-4 flex gap-2">
+        <button class="bg-blue-500 p-2 rounded-md" type="button" onclick="openPage('page1')">Page 1: Video Stream</button>
+        <button class="bg-emerald-500 p-2 rounded-md" type="button" onclick="openPage('page2')">Page 2: Share Screen</button>
+        <button class="bg-red-500 p-2 rounded-md" type="button" onclick="Logout()">LOG out</button>
+      </div>
+
+      <div id="page1">
+        <button class="bg-amber-300 text-black p-2 rounded-md mb-2" type="button" onclick="startVideo()">Start Video Stream</button>
+        <br>
+        <video id="cam" autoplay playsinline width="640" height="480" style="background: black; display: none;"></video>
+      </div>
+
+      <div id="page2" style="display: none;">
+        <button class="bg-slate-400 text-black p-2 rounded-md mb-2" type="button" onclick="startScreen()">Start Screen Share</button>
+        <br>
+        <video id="screenCam" autoplay playsinline width="640" height="480" style="background: black; display: none;"></video>
+      </div>
+    </div>
+
+    <script src="./A1.js"></script>
+  </body>
+</html>
